@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wickline"
+  short_description: "Read Axiom charts and test Solana trade ideas"
+  icon_large: "./assets/wickline.svg"
+  brand_color: "#C5FF54"
+  default_prompt: "Use $wickline to review the Solana coin I have open on Axiom and tell me what could invalidate the trade."
